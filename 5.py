@@ -164,3 +164,6 @@ while True:
                     break
                 else:
                     print("Неверный выбор!")
+
+    elif choice == '5':
+        break
