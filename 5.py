@@ -56,3 +56,22 @@ def function_3():
             if j > i and array[i][j] > 0:
                 count += 1
     print(f"Количество положительных элементов выше главной диагонали: {count}")
+
+def function_4():
+    if array is None:
+        print("Массив не создан!")
+        return
+    
+    if cols < 2:
+        print("Нужно минимум 2 столбца для замены!")
+        return
+    
+    print("Массив до замены:")
+    print(array)
+    
+    temp = array[:, 0].copy()
+    array[:, 0] = array[:, -1]
+    array[:, -1] = temp
+    
+    print("\nМассив после замены первого и последнего столбцов:")
+    print(array)
