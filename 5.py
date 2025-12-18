@@ -134,3 +134,11 @@ while True:
         elif mode == '2':
             array = np.random.randint(-50, 51, size=(rows, cols))
         print("Массив создан!")
+
+    elif choice == '3':
+        if array is None:
+            print("Массив не создан!")
+        else:
+            print(f"Массив {rows}x{cols}:")
+            print(array)
+    
