@@ -75,3 +75,30 @@ def function_4():
     
     print("\nМассив после замены первого и последнего столбцов:")
     print(array)
+
+def function_5():
+    if array is None:
+        print("Массив не создан!")
+        return
+    
+    total_sum = 0
+    rows_without_zeros = []
+    
+    for i in range(rows):
+        has_zero = False
+        for j in range(cols):
+            if array[i][j] == 0:
+                has_zero = True
+                break
+        
+        if not has_zero:
+            rows_without_zeros.append(i)
+            for j in range(cols):
+                if array[i][j] > 0:
+                    total_sum += array[i][j]
+    
+    if rows_without_zeros:
+        print(f"Строки без нулевых элементов: {rows_without_zeros}")
+        print(f"Сумма положительных элементов в этих строках: {total_sum}")
+    else:
+        print("В массиве нет строк без нулевых элементов")
