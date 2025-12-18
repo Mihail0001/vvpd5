@@ -25,3 +25,18 @@ def function_1():
                 found = True
     if not found:
         print("Отрицательных элементов нет")
+
+def function_2():
+    if array is None:
+        print("Массив не создан!")
+        return
+    
+    print("Элементы, кратные 5, и их индексы:")
+    found = False
+    for i in range(rows):
+        for j in range(cols):
+            if array[i][j] % 5 == 0:
+                print(f"[{i}][{j}] = {array[i][j]}")
+                found = True
+    if not found:
+        print("Элементов, кратных 5, нет")
