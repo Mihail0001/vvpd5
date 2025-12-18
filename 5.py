@@ -142,3 +142,25 @@ while True:
             print(f"Массив {rows}x{cols}:")
             print(array)
     
+    elif choice == '4':
+        if array is None:
+            print("Сначала создайте массив!")
+        else:
+            while True:
+                print_functions_menu()
+                func_choice = input("Выберите функцию: ")
+                
+                if func_choice == '1':
+                    function_1()
+                elif func_choice == '2':
+                    function_2()
+                elif func_choice == '3':
+                    function_3()
+                elif func_choice == '4':
+                    function_4()
+                elif func_choice == '5':
+                    function_5()
+                elif func_choice == '6':
+                    break
+                else:
+                    print("Неверный выбор!")
