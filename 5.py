@@ -111,3 +111,8 @@ while True:
     print("5. Выход")
 
     choice = input("Выберите: ")
+
+    if choice == '1':
+        rows = int(input("Строки: "))
+        cols = int(input("Столбцы: "))
+        print(f"Размер: {rows}x{cols}")
