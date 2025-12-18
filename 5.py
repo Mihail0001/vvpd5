@@ -40,3 +40,19 @@ def function_2():
                 found = True
     if not found:
         print("Элементов, кратных 5, нет")
+
+def function_3():
+    if array is None:
+        print("Массив не создан!")
+        return
+    
+    if rows != cols:
+        print("Массив не квадратный! Главная диагональ определена только для квадратных матриц")
+        return
+    
+    count = 0
+    for i in range(rows):
+        for j in range(cols):
+            if j > i and array[i][j] > 0:
+                count += 1
+    print(f"Количество положительных элементов выше главной диагонали: {count}")
