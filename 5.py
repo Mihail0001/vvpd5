@@ -116,3 +116,21 @@ while True:
         rows = int(input("Строки: "))
         cols = int(input("Столбцы: "))
         print(f"Размер: {rows}x{cols}")
+
+    elif choice == '2':
+        if rows == 0 or cols == 0:
+            print("Сначала введите размер!")
+            continue
+
+        print("1. Ручной ввод")
+        print("2. Автоматический ввод")
+        mode = input("Выберите: ")
+
+        if mode == '1':
+            array = np.zeros((rows, cols), dtype=int)
+            for i in range(rows):
+                for j in range(cols):
+                    array[i][j] = int(input(f"[{i}][{j}]: "))
+        elif mode == '2':
+            array = np.random.randint(-50, 51, size=(rows, cols))
+        print("Массив создан!")
